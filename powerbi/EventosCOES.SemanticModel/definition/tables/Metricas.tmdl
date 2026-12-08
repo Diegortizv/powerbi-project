@@ -1,0 +1,189 @@
+/// Tabla que solo contiene las medidas del reporte.
+table Metricas
+	lineageTag: 12bf20b4-2ae4-4e3d-a3ae-ae0cae298b60
+
+	/// Número de eventos relevantes (todas las filas de fact_eventos en el contexto).
+	measure 'N Eventos' = COUNTROWS ( 'fact_eventos' )
+		formatString: #,0
+		displayFolder: Eventos
+		lineageTag: b01f31ea-9023-4b31-a0ce-1d0131f7228c
+
+	/// Eventos de tipo desconexión o recierre (fallas). Excluye situaciones excepcionales y otros. KEEPFILTERS: respeta el slicer de tipo.
+	measure 'N Fallas' =
+			CALCULATE (
+			    [N Eventos],
+			    KEEPFILTERS ( 'fact_eventos'[tipo_evento] IN { "desconexión", "recierre" } )
+			)
+		formatString: #,0
+		displayFolder: Eventos
+		lineageTag: 48a997e8-fa93-4357-916a-fb8d702d5e89
+
+	/// N Eventos / número de meses calendario (Año-Mes) en el contexto. Permite comparar periodos de distinta duración (lluvias 5 meses, estiaje 7).
+	measure 'Eventos por Mes' =
+			DIVIDE (
+			    [N Eventos],
+			    DISTINCTCOUNT ( 'dim_fecha'[Año-Mes] )
+			)
+		formatString: #,0.0
+		displayFolder: Eventos
+		lineageTag: a05c29fc-6d29-44a0-90c3-1d33f3f3432c
+
+	/// Duración media de los eventos, en minutos. Sensible a la cola de eventos > 24 h; comparar con la mediana.
+	measure 'Duración Promedio (min)' = AVERAGE ( 'fact_eventos'[duracion_min] )
+		formatString: #,0.0
+		displayFolder: Duración
+		lineageTag: 20a94aae-dc12-4ebd-87b7-8e6668ef7f36
+
+	/// Duración típica (mediana) de los eventos, en minutos.
+	measure 'Duración Mediana (min)' = MEDIAN ( 'fact_eventos'[duracion_min] )
+		formatString: #,0.0
+		displayFolder: Duración
+		lineageTag: bbfac9f6-4cfc-4c59-bceb-fdcf3fa865c7
+
+	/// Suma de MW afectados (generación perdida + carga interrumpida) extraídos del texto. Eventos sin MW en el informe no suman.
+	measure 'MW Afectados' = SUM ( 'fact_eventos'[mw_afectados] )
+		formatString: #,0
+		displayFolder: Impacto
+		lineageTag: 65f1ea9f-81f4-44e1-b184-c35e736750d8
+
+	/// Eventos con corte de suministro / eventos cuyo informe dice si hubo o no corte (se excluyen los que no lo dicen). 0 % si hay eventos con dato y ninguno cortó; vacío si no hay eventos con dato.
+	measure '% con Corte' =
+			DIVIDE (
+			    // 0 (no vacío) si hay eventos con dato y ninguno cortó suministro
+			    COALESCE ( CALCULATE ( [N Eventos], 'fact_eventos'[hubo_corte] = TRUE () ), 0 ),
+			    CALCULATE ( [N Eventos], NOT ISBLANK ( 'fact_eventos'[hubo_corte] ) )
+			)
+		formatString: 0.0%
+		displayFolder: Impacto
+		lineageTag: 581f49ad-1020-4fe1-80cc-c8cac2425e00
+
+	/// N Eventos del mes calendario anterior (DATEADD -1 mes). Vacío en enero 2023 (no hay datos previos).
+	measure 'Eventos Mes Anterior' =
+			CALCULATE (
+			    [N Eventos],
+			    DATEADD ( 'dim_fecha'[Fecha], -1, MONTH )
+			)
+		formatString: #,0
+		displayFolder: Tiempo
+		lineageTag: ddd63fb3-2a93-40fa-bbf0-072b6f7a45f7
+
+	/// (N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior.
+	measure 'Variación %' =
+			DIVIDE (
+			    [N Eventos] - [Eventos Mes Anterior],
+			    [Eventos Mes Anterior]
+			)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Tiempo
+		lineageTag: 6f8c8fe6-0c55-4e54-b66f-161cc64332a6
+
+	/// N Eventos acumulados desde el 1 de enero del año en contexto (TOTALYTD).
+	measure 'Eventos Acumulados en el Año' = TOTALYTD ( [N Eventos], 'dim_fecha'[Fecha] )
+		formatString: #,0
+		displayFolder: Tiempo
+		lineageTag: 93d1cf6d-8c7a-4751-a669-9d26491c8bcd
+
+	/// Número de equipos distintos con al menos una desconexión o recierre.
+	measure 'Equipos con Fallas' =
+			CALCULATE (
+			    DISTINCTCOUNT ( 'fact_eventos'[equipo_id] ),
+			    KEEPFILTERS ( 'fact_eventos'[tipo_evento] IN { "desconexión", "recierre" } )
+			)
+		formatString: #,0
+		displayFolder: Reincidencia
+		lineageTag: 71336960-3069-407a-bcf6-448e79f3569e
+
+	/// Número de equipos con 3 o más fallas (desconexión o recierre) en el contexto. Regla aprobada por el grupo.
+	measure 'Equipos Reincidentes' =
+			COUNTROWS (
+			    FILTER (
+			        VALUES ( 'fact_eventos'[equipo_id] ),
+			        [N Fallas] >= 3
+			    )
+			)
+		formatString: #,0
+		displayFolder: Reincidencia
+		lineageTag: 5055007f-c860-4b4d-b3ec-02c942d95ba3
+
+	/// N Eventos del mismo periodo del año anterior (SAMEPERIODLASTYEAR). Solo cuando hay un único año en contexto; vacío en 2023 (no hay datos previos).
+	measure 'Eventos Año Anterior' =
+			IF (
+			    HASONEVALUE ( 'dim_fecha'[Año] ),
+			    CALCULATE ( [N Eventos], SAMEPERIODLASTYEAR ( 'dim_fecha'[Fecha] ) )
+			)
+		formatString: #,0
+		displayFolder: Tiempo
+		lineageTag: d70159cc-dfc6-42ac-a7cc-d2d4f82cac22
+
+	/// (N Eventos - Eventos Año Anterior) / Eventos Año Anterior.
+	measure 'Variación Eventos vs AA' =
+			DIVIDE (
+			    [N Eventos] - [Eventos Año Anterior],
+			    [Eventos Año Anterior]
+			)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Tiempo
+		lineageTag: 7b7f23fd-7c22-4153-8ce0-949f5f23763e
+
+	/// N Fallas del mismo periodo del año anterior (SAMEPERIODLASTYEAR). Solo cuando hay un único año en contexto; vacío en 2023.
+	measure 'Fallas Año Anterior' =
+			IF (
+			    HASONEVALUE ( 'dim_fecha'[Año] ),
+			    CALCULATE ( [N Fallas], SAMEPERIODLASTYEAR ( 'dim_fecha'[Fecha] ) )
+			)
+		formatString: #,0
+		displayFolder: Tiempo
+		lineageTag: a2eea466-750e-4ce0-8fe4-d135fa9b1206
+
+	/// (N Fallas - Fallas Año Anterior) / Fallas Año Anterior.
+	measure 'Variación Fallas vs AA' =
+			DIVIDE (
+			    [N Fallas] - [Fallas Año Anterior],
+			    [Fallas Año Anterior]
+			)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Tiempo
+		lineageTag: 42244e0a-09fb-4691-849c-9f94bd27b7c7
+
+	/// Frase para la tarjeta de eventos: variación frente al año anterior, o una indicación si no hay un único año elegido.
+	measure 'Texto Eventos vs AA' =
+			VAR v = [Variación Eventos vs AA]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        NOT HASONEVALUE ( 'dim_fecha'[Año] ), "Elige un año para compararlo con el anterior",
+			        ISBLANK ( v ), "Sin año anterior para comparar",
+			        FORMAT ( v, "+0.0%;-0.0%;0.0%" ) & " vs año anterior (" & FORMAT ( [Eventos Año Anterior], "#,0" ) & ")"
+			    )
+		displayFolder: Tiempo
+		lineageTag: 7c76b985-e797-4724-8ce8-e73c78f54a16
+
+	/// Frase para la tarjeta de fallas: variación frente al año anterior, o una indicación si no hay un único año elegido.
+	measure 'Texto Fallas vs AA' =
+			VAR v = [Variación Fallas vs AA]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        NOT HASONEVALUE ( 'dim_fecha'[Año] ), "Elige un año para compararlo con el anterior",
+			        ISBLANK ( v ), "Sin año anterior para comparar",
+			        FORMAT ( v, "+0.0%;-0.0%;0.0%" ) & " vs año anterior (" & FORMAT ( [Fallas Año Anterior], "#,0" ) & ")"
+			    )
+		displayFolder: Tiempo
+		lineageTag: d2f15ef6-ef10-4ec6-85b5-a4a9b0d3279a
+
+	/// Columna técnica vacía (la tabla solo aloja medidas).
+	column Columna
+		dataType: string
+		isHidden
+		lineageTag: dba71622-55c8-4f98-bc3e-9472df79cd2d
+		summarizeBy: none
+		sourceColumn: Columna
+
+	partition Metricas = m
+		mode: import
+		source =
+				let
+				    Tabla = #table(type table [Columna = text], {})
+				in
+				    Tabla
+

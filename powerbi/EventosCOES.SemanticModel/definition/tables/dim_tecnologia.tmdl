@@ -1,0 +1,49 @@
+/// Tecnología del equipo (de la ubicación o la familia). Una fila = una tecnología.
+table dim_tecnologia
+	lineageTag: 0d85b6ba-3460-4e9b-8a7e-33d33edee631
+
+	/// Código de tecnología (clave).
+	column Tecnología
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 41b9ad68-9d91-4c29-afd8-19a2044efb6f
+		summarizeBy: none
+		sourceColumn: Tecnología
+		sortByColumn: Orden
+
+	/// Nombre legible de la tecnología.
+	column 'Nombre Tecnología'
+		dataType: string
+		lineageTag: cf9a9b8e-b211-4718-b912-2ceb8d392578
+		summarizeBy: none
+		sourceColumn: Nombre Tecnología
+		sortByColumn: Orden
+
+	/// Orden fijo (por frecuencia) para ejes y leyendas.
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 4ff39f3f-d502-4ff6-8787-eab70b1c1a43
+		summarizeBy: none
+		sourceColumn: Orden
+
+	partition dim_tecnologia = m
+		mode: import
+		source =
+				let
+				    Tabla = #table(
+				        type table [#"Tecnología" = text, #"Nombre Tecnología" = text, Orden = Int64.Type],
+				        {
+				            {"línea", "Línea de transmisión", 1},
+				            {"C.H.", "Central hidroeléctrica", 2},
+				            {"S.E.", "Subestación", 3},
+				            {"C.T.", "Central térmica", 4},
+				            {"C.E.", "Central eólica", 5},
+				            {"C.S.", "Central solar", 6},
+				            {"otro", "Otro", 7}
+				        }
+				    )
+				in
+				    Tabla
+

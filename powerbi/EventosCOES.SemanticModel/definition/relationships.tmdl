@@ -1,0 +1,16 @@
+relationship fact_eventos_fecha_dim_fecha_Fecha
+	fromColumn: fact_eventos.fecha
+	toColumn: dim_fecha.Fecha
+
+relationship fact_eventos_empresa_dim_empresa_Empresa
+	fromColumn: fact_eventos.empresa
+	toColumn: dim_empresa.Empresa
+
+relationship fact_eventos_tecnologia_dim_tecnologia_Tecnología
+	fromColumn: fact_eventos.tecnologia
+	toColumn: dim_tecnologia.Tecnología
+
+relationship 'fact_eventos_tipo_evento_dim_tipo_evento_Tipo de Evento'
+	fromColumn: fact_eventos.tipo_evento
+	toColumn: dim_tipo_evento.'Tipo de Evento'
+

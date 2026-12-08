@@ -1,0 +1,17 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-PE
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
+
+ref table fact_eventos
+ref table dim_empresa
+ref table dim_tecnologia
+ref table dim_tipo_evento
+ref table Metricas
+ref table dim_fecha
+
+ref cultureInfo es-PE
+

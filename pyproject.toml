@@ -1,0 +1,29 @@
+[project]
+name = "coes-eventos"
+version = "0.1.0"
+description = "Extracción, limpieza, EDA y dashboard Power BI de los Eventos Relevantes del COES (2023-2025)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "openpyxl>=3.1",
+    "xlrd>=2.0",
+    "playwright>=1.45",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "jupyter>=1.0",
+    "nbconvert>=7.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv]
+package = false

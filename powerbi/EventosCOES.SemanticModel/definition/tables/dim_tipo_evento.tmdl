@@ -1,0 +1,46 @@
+/// Tipo de evento clasificado a partir del texto. Una fila = un tipo.
+table dim_tipo_evento
+	lineageTag: 7dd3ccb7-4d7c-42b9-960a-084aae1edf81
+
+	/// Código del tipo (clave).
+	column 'Tipo de Evento'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 0c3af479-c9f8-4f61-b659-2583be1841b9
+		summarizeBy: none
+		sourceColumn: Tipo de Evento
+		sortByColumn: Orden
+
+	/// Desconexión y recierre son fallas; situación excepcional es una declaración operativa.
+	column 'Nombre Tipo'
+		dataType: string
+		lineageTag: d1953de8-517e-4a57-a4b9-2a8792e30466
+		summarizeBy: none
+		sourceColumn: Nombre Tipo
+		sortByColumn: Orden
+
+	/// Orden fijo para ejes y leyendas.
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 36c4270e-5f21-4ee3-809b-0facd209d59b
+		summarizeBy: none
+		sourceColumn: Orden
+
+	partition dim_tipo_evento = m
+		mode: import
+		source =
+				let
+				    Tabla = #table(
+				        type table [#"Tipo de Evento" = text, #"Nombre Tipo" = text, Orden = Int64.Type],
+				        {
+				            {"desconexión", "Desconexión", 1},
+				            {"situación excepcional", "Situación excepcional", 2},
+				            {"recierre", "Recierre", 3},
+				            {"otro", "Otro", 4}
+				        }
+				    )
+				in
+				    Tabla
+

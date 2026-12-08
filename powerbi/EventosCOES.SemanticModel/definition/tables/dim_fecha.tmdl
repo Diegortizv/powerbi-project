@@ -1,0 +1,82 @@
+/// Calendario diario 2023-01-01 a 2025-12-31. Una fila = un día. Marcada como tabla de fechas.
+table dim_fecha
+	lineageTag: e444f194-e72c-48af-89af-87db496c2d59
+	dataCategory: Time
+
+	/// Día calendario (clave hacia fact_eventos[fecha]).
+	column Fecha
+		isUnique
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 19ae19fd-d4b1-4f98-87fd-ab87ea7ace03
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+	/// Año calendario.
+	column Año = YEAR ( 'dim_fecha'[Fecha] )
+		dataType: int64
+		formatString: 0
+		lineageTag: 39ff4ab9-30d3-4a07-b5de-68182ce5b193
+		summarizeBy: none
+
+	/// Número de mes (1-12); ordena Nombre Mes y Mes Corto.
+	column Mes = MONTH ( 'dim_fecha'[Fecha] )
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 12ae6ebf-d331-4eff-bc1c-7bebbe8d3555
+		summarizeBy: none
+
+	/// Nombre del mes en español.
+	column 'Nombre Mes' = SWITCH ( MONTH ( 'dim_fecha'[Fecha] ), 1, "Enero", 2, "Febrero", 3, "Marzo", 4, "Abril", 5, "Mayo", 6, "Junio", 7, "Julio", 8, "Agosto", 9, "Septiembre", 10, "Octubre", 11, "Noviembre", 12, "Diciembre" )
+		dataType: string
+		lineageTag: 6f96ad9b-5213-4215-806d-45e082697001
+		summarizeBy: none
+		sortByColumn: Mes
+
+	/// Abreviatura del mes, para ejes.
+	column 'Mes Corto' = SWITCH ( MONTH ( 'dim_fecha'[Fecha] ), 1, "Ene", 2, "Feb", 3, "Mar", 4, "Abr", 5, "May", 6, "Jun", 7, "Jul", 8, "Ago", 9, "Sep", 10, "Oct", 11, "Nov", 12, "Dic" )
+		dataType: string
+		lineageTag: 562f2ccf-2eda-4751-a005-93ddf874d39c
+		summarizeBy: none
+		sortByColumn: Mes
+
+	/// Primer día del mes; eje de las tendencias mensuales.
+	column 'Inicio de Mes' = DATE ( YEAR ( 'dim_fecha'[Fecha] ), MONTH ( 'dim_fecha'[Fecha] ), 1 )
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: a0705f12-068a-44f4-9e8b-b85b0fc5a107
+		summarizeBy: none
+
+	/// Año y mes como texto (AAAA-MM); cuenta los meses en Eventos por Mes.
+	column Año-Mes = FORMAT ( 'dim_fecha'[Fecha], "yyyy-MM" )
+		dataType: string
+		lineageTag: 67383c98-9b4d-4a9d-925b-f706d73dfffa
+		summarizeBy: none
+
+	/// 1 = lunes ... 7 = domingo; ordena Día de la Semana.
+	column 'Día de la Semana Nº' = WEEKDAY ( 'dim_fecha'[Fecha], 2 )
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 124383ce-6a87-4692-80de-2bfea48a1d04
+		summarizeBy: none
+
+	/// Nombre del día de la semana.
+	column 'Día de la Semana' = SWITCH ( WEEKDAY ( 'dim_fecha'[Fecha], 2 ), 1, "Lunes", 2, "Martes", 3, "Miércoles", 4, "Jueves", 5, "Viernes", 6, "Sábado", 7, "Domingo" )
+		dataType: string
+		lineageTag: 389d79d1-2edc-4a85-a3d6-703ee114f7a2
+		summarizeBy: none
+		sortByColumn: 'Día de la Semana Nº'
+
+	/// Lluvias (diciembre a abril) o Estiaje (mayo a noviembre).
+	column Temporada = IF ( MONTH ( 'dim_fecha'[Fecha] ) IN { 12, 1, 2, 3, 4 }, "Lluvias", "Estiaje" )
+		dataType: string
+		lineageTag: 50c6f46c-61dd-4eaa-8a96-3ae86699cdaf
+		summarizeBy: none
+
+	partition dim_fecha = calculated
+		mode: import
+		source = SELECTCOLUMNS ( CALENDAR ( DATE ( 2023, 1, 1 ), DATE ( 2025, 12, 31 ) ), "Fecha", [Date] )
+

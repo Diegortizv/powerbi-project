@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "EventosCOES"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3487ced0-889c-4e95-a3af-85be2577f716"
+  }
+}

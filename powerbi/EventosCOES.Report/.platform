@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "EventosCOES"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "77a79c71-af8e-44bf-9ac1-e8a921f1f43b"
+  }
+}

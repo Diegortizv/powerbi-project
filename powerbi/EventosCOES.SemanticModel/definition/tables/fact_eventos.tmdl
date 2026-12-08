@@ -1,0 +1,224 @@
+/// Eventos relevantes del SEIN publicados por el COES, 2023-2025. Una fila = un evento (un equipo, un inicio).
+table fact_eventos
+	lineageTag: aebadcc5-aaec-4a3b-a137-6e3f02d3eddc
+
+	/// Identificador del evento en el portal del COES.
+	column id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ea621249-e98d-46ed-b210-e84b72a92fd4
+		summarizeBy: none
+		sourceColumn: id
+
+	/// Fecha y hora de inicio del evento.
+	column inicio
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: ab36e3c8-5cd2-465f-a9a5-06dfb092b98b
+		summarizeBy: none
+		sourceColumn: inicio
+
+	/// Fecha y hora de fin del evento.
+	column final
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 2011b599-8c11-44fa-a687-6fd9e4859157
+		summarizeBy: none
+		sourceColumn: final
+
+	/// Fecha (sin hora) de inicio; clave hacia dim_fecha.
+	column fecha
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 87d0728e-ae0d-4624-a0d5-9948937dac2f
+		summarizeBy: none
+		sourceColumn: fecha
+
+	/// Empresa titular del equipo; clave hacia dim_empresa.
+	column empresa
+		dataType: string
+		isHidden
+		lineageTag: 53173c3d-cc8c-40ca-8aca-e6403d09d628
+		summarizeBy: none
+		sourceColumn: empresa
+
+	/// Instalación donde ocurrió el evento (central, subestación o línea).
+	column ubicacion
+		dataType: string
+		lineageTag: 4267696c-b670-4d6c-a6c7-a326245fee18
+		summarizeBy: none
+		sourceColumn: ubicacion
+
+	/// Código del equipo dentro de la ubicación.
+	column equipo
+		dataType: string
+		lineageTag: e1e13ccb-8e39-42ef-bfd9-a86829ca6d7e
+		summarizeBy: none
+		sourceColumn: equipo
+
+	/// Identificador único del equipo: UBICACIÓN | EQUIPO. Base de las reincidencias.
+	column equipo_id
+		dataType: string
+		lineageTag: 97d8d9c7-3b3b-409e-b0d2-b968e3b3a768
+		summarizeBy: none
+		sourceColumn: equipo_id
+
+	/// Familia del equipo según el COES (p. ej. Generador hidroeléctrico).
+	column familia_nombre
+		dataType: string
+		lineageTag: 1b4f9128-6831-41c6-8c6d-cc8f3a7e114a
+		summarizeBy: none
+		sourceColumn: familia_nombre
+
+	/// Tecnología; clave hacia dim_tecnologia.
+	column tecnologia
+		dataType: string
+		isHidden
+		lineageTag: 4b68f01e-41a5-4253-9741-e283ba7bcab9
+		summarizeBy: none
+		sourceColumn: tecnologia
+
+	/// Tipo de evento; clave hacia dim_tipo_evento.
+	column tipo_evento
+		dataType: string
+		isHidden
+		lineageTag: c3d66ddb-833f-4596-918e-8072e2878ee7
+		summarizeBy: none
+		sourceColumn: tipo_evento
+
+	/// Causa clasificada a partir del texto del informe (vacía si el evento no tiene detalle).
+	column causa
+		dataType: string
+		lineageTag: 360a9e9c-2eb8-4af2-9f1d-02b45b9f022d
+		summarizeBy: none
+		sourceColumn: causa
+
+	/// TRUE si el informe dice que hubo corte de suministro, FALSE si dice que no, vacío si no lo dice.
+	column hubo_corte
+		dataType: boolean
+		isHidden
+		lineageTag: eda14286-6dea-45fe-82c4-f1f93e514ab3
+		summarizeBy: none
+		sourceColumn: hubo_corte
+
+	/// Duración del evento en minutos (final - inicio).
+	column duracion_min
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 334fe7bc-533c-4e1c-9ffb-ba41e3016b27
+		summarizeBy: none
+		sourceColumn: duracion_min
+
+	/// TRUE si la duración supera 24 h.
+	column evento_largo
+		dataType: boolean
+		isHidden
+		lineageTag: 27ddcd7a-02b0-4ce5-9738-269b534ad1bf
+		summarizeBy: none
+		sourceColumn: evento_largo
+
+	/// Mayor tensión (kV) mencionada en el informe; vacía si no se menciona.
+	column kv
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 314b988b-1461-44e7-93b1-7616fbacf567
+		summarizeBy: none
+		sourceColumn: kv
+
+	/// MW de generación perdidos según el informe.
+	column mw_generacion
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 296c8490-8413-4ca2-9aec-d40326497db8
+		summarizeBy: none
+		sourceColumn: mw_generacion
+
+	/// MW de carga interrumpida según el informe.
+	column mw_carga_interrumpida
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 07562274-a186-4f28-98b2-8777b583849d
+		summarizeBy: none
+		sourceColumn: mw_carga_interrumpida
+
+	/// MW afectados = generación + carga; vacío si el informe no da MW.
+	column mw_afectados
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 8f10fefc-38ac-4fe6-970c-d40bdf9c3151
+		summarizeBy: none
+		sourceColumn: mw_afectados
+
+	/// Hora de inicio (0-23).
+	column hora
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b0e3410-e971-4d02-af95-97320c6b437c
+		summarizeBy: none
+		sourceColumn: hora
+
+	/// Título del evento en el portal del COES.
+	column descripcion
+		dataType: string
+		lineageTag: 911ae24a-c91e-44b7-896f-9f29e14e987d
+		summarizeBy: none
+		sourceColumn: descripcion
+
+	/// Orden de Rango de Duración.
+	column 'Rango de Duración Orden' = SWITCH ( TRUE (), 'fact_eventos'[duracion_min] < 60, 1, 'fact_eventos'[duracion_min] < 360, 2, 'fact_eventos'[duracion_min] <= 1440, 3, 4 )
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d20a7e6c-3229-4a52-b8a8-a0f1fc42f48e
+		summarizeBy: none
+
+	/// Duración agrupada: < 1 h, 1-6 h, 6-24 h, > 24 h.
+	column 'Rango de Duración' = SWITCH ( TRUE (), 'fact_eventos'[duracion_min] < 60, "< 1 h", 'fact_eventos'[duracion_min] < 360, "1-6 h", 'fact_eventos'[duracion_min] <= 1440, "6-24 h", "> 24 h" )
+		dataType: string
+		lineageTag: d39c0a79-3f3b-4195-8ece-7c28ded165c6
+		summarizeBy: none
+		sortByColumn: 'Rango de Duración Orden'
+
+	/// Duración del evento en horas.
+	column 'Duración (h)' = 'fact_eventos'[duracion_min] / 60
+		dataType: double
+		formatString: #,0.0
+		lineageTag: a03a11af-7bac-4be5-9ad9-9a73685f6e01
+		summarizeBy: none
+
+	/// Orden de Rango de Tensión (Sin dato al final).
+	column 'Rango de Tensión Orden' = SWITCH ( TRUE (), ISBLANK ( 'fact_eventos'[kv] ), 6, 'fact_eventos'[kv] <= 30, 1, 'fact_eventos'[kv] < 70, 2, 'fact_eventos'[kv] <= 150, 3, 'fact_eventos'[kv] <= 300, 4, 5 )
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 750ffa18-2a4a-46ec-896a-2539d022b0d1
+		summarizeBy: none
+
+	/// Mayor tensión mencionada en el informe, agrupada.
+	column 'Rango de Tensión' = SWITCH ( TRUE (), ISBLANK ( 'fact_eventos'[kv] ), "Sin dato", 'fact_eventos'[kv] <= 30, "≤ 30 kV", 'fact_eventos'[kv] < 70, "31-69 kV", 'fact_eventos'[kv] <= 150, "70-150 kV", 'fact_eventos'[kv] <= 300, "151-300 kV", "> 300 kV" )
+		dataType: string
+		lineageTag: 176a0013-afbe-4d43-945c-743db6201638
+		summarizeBy: none
+		sortByColumn: 'Rango de Tensión Orden'
+
+	/// Sí / No según el informe; Sin dato si el informe no lo dice.
+	column 'Corte de Suministro' = IF ( ISBLANK ( 'fact_eventos'[hubo_corte] ), "Sin dato", IF ( 'fact_eventos'[hubo_corte], "Sí", "No" ) )
+		dataType: string
+		lineageTag: a22e8609-250f-473e-94c4-2266f6472b42
+		summarizeBy: none
+
+	partition fact_eventos = m
+		mode: import
+		source =
+				let
+				    Origen = Eventos_Base,
+				    SinTipoEmpresa = Table.RemoveColumns(Origen, {"tipo_empresa"})
+				in
+				    SinTipoEmpresa
+

@@ -1,0 +1,162 @@
+[
+ {
+  "id": 319974,
+  "ubicacion": "L. PORTILLO-ÑAÑA",
+  "equipo": "L-6577",
+  "familia": "LINEA",
+  "descripcion": "DESCONEXIÓN DE LA LÍNEA L-6577 (PORTILLO - NAÑA) 60KV",
+  "detalle": "Desconectó la línea L-6577 (Portillo - Ñaña) de 60 kV por actuación de la protección diferencial (87L) ante falla, debido a causas que se encuentran en investigación, según lo informado por LUZ DEL SUR, titular de la línea. No hubo interrupción de suministros. A las 20:47:09 h, se conectó la línea L-6577."
+ },
+ {
+  "id": 321780,
+  "ubicacion": "S.E. POROMA",
+  "equipo": "S.E. POROMA",
+  "familia": "SSEE",
+  "descripcion": "DESCONEXIÓN DE LA S.E. POROMA 500 KV",
+  "detalle": "Desconectó la S.E. Poroma de 500 kV por una falla, debido a la pérdida de aislamiento de un equipo conectado directamente a la barra “B” de 500 kV, según lo informado por ISA TRM y ATS. Como consecuencia, se desconectaron las líneas L-5031 (Poroma – Colcabamba), L-5032 (Poroma – Chilca), L-5033 (Poroma – Yarabamba), L-5034 (Poroma – Ocoña), L-5035 (Yarabamba – Montalvo), L-5036 (Ocoña – San José) y L-5037 (San José – Montalvo) de 500 kV; las líneas L-2292 y L-2293 (Marcona – Poroma) de 220 kV; y los autotransformadores AUT-5371 y AUT-5372 de 500/220 kV de la S.E. Poroma. Este evento originó la interrupción del suministro en las S.E.E. Marcona, Poroma, San José, Montalvo, Combapata, Sicuani, Moquegua, Puno y Los Héroes, con un total de 1525.22 MW. Durante el evento se produjo la desconexión de las líneas L-2055 / L-2056 (Cotaruse - Las Bambas) por actuación de su protección de mínima tensión, interrumpiendo el suministro del usuario libre Minera Las Bambas y la desconexión de la línea L-2024 (Tintaya Nueva - Constancia) en la S.E. Tintaya Nueva. Asimismo, se registró la desconexión de las líneas L-1026 (Toquepala – Aricota 2) de 138 Kv, las L-6620 (Aricota 2 – Tomasiri), L-6637 (Los Héroes – Tomasiri), con lo cual se interrumpió el suministro en las subestaciones Ilabaya, Tarata y Candrave, asimismo desconectaron las CC.HH. Aricota 1 y Aricota 2. Desconectaron las líneas L-2025 / L-2026 (Socabaya – Moquegua), la línea L-2039 (Chilota – Puno) , L-2030 (Moquegua – Chilota) en la S.E. Moquegua y los transformadores TR-1 y AT-1 en la S.E. Los Héroes y Puno, respectivamente. Se reportó la desconexión de las líneas L-2022 / L-2023 (Socabaya – Tintaya Nueva), L-1037 (Tintaya Nueva – Tintaya) de 138 kV y el autotransformador AT-2 en la S.E. Tintaya Nueva. Asimismo, se registró la desconexión de la línea L-2036 (Montalvo – los Héroes) de 220 kV y el transformador TR-2 de la S.E. Los Héroes quedó fuera de servicio. En la S.E. Azángaro, desconectó la línea L-1010 (San Gabán – Azángaro), la línea L-1011 (Azángaro – Juliaca) y L-1009 (Azángaro – San Rafael) de 138 kV, con lo cual, la C.H. San Gabán quedó operando en sistema aislado. Por otro lado, las empresas Electrosureste, Electropuno, Minsur y Seal reportaron interrupción de suministros por activación del ERACMF con un total de 57 MW. Se reportó un total aproximado de 1500 MW interrumpidos, producto de ello, la frecuencia se incrementó de 59.92 Hz a 61.69 Hz activándose el esquema de sobrefrecuencia EDAGSF, originando la desconexión de las CC.HH. Charcani V, Machupicchu II, San Gabán III. Asimismo, desconectaron las centrales Charcani I, II, III y IV, C.H. Runatullo II, C.H. Runatullo III, C.H. Aricota 1, C.H. Aricota 2, C.H. Restitución (G1 y G2), C.E. San Juan de Marcona, C.E. Punta Lomitas, CC.HH. Ángel I, II y III, C.T. Refinería Talara (TV2), C.H. Callahuanca (G4), C.H. Yanango (G1), C.H. Cahua, C.T. Ventanilla, C.H. Machupicchu I (G1,G3) con un total de 1169,14 MW. A partir de la 01:54 h, se coordinó normalizar el suministro interrumpido de los usuarios Mina Justa y Las Bambas. A las 02:02 h se conectó la línea L-2025 (Moquegua - Socabaya). A las 02:04 h se conectó la línea L-5032 (Poroma – Chilca CTM). A las 02:07 h se energizó la barra de 220 kV de la S.E. Moquegua. A las 02:10 h, se conectó el AUT-5372 de la S.E. Poroma. A las 02:22 h se coordinó con la empresa SPCC normalizar su carga interrumpida. A las 02:39 h se conectó la línea L-5034. A las 02:43 h se conectó la línea L-5036 y se energizó la barra \"A\" de la S.E. San José 500 kV. A las 02:45 h se energizó la S.E. Montalvo 500 kV. A las 02:51 se energizaron los transformadores de la S.E. San José y a las 02.52 h se coordinó con CERRO VERDE normalizar el suministro interrumpido. A las 02:54 h se conectó la línea L-2057. A las 03:06 h se energizó la S.E. Los Héroes y se procedió a normalizar el suministro interrumpido. A las 04:02 h se conectó la línea L-5035. A las 04:38 h se conectó la línea L-2026."
+ },
+ {
+  "id": 320067,
+  "ubicacion": "S.E. CAMPO ARMIÑO",
+  "equipo": "SS.EE.",
+  "familia": "SSEE",
+  "descripcion": "DESCONEXIÓN DE LA BARRA A DE 220 KV DE LA S.E. CAMPO ARMIÑO",
+  "detalle": "Se produjo la desconexión de la barra A de 220 kV de la S.E. Campo Armiño debido a una falla bifásica a tierra en las fases \"R\" y \"S\" en la celda de 220 kV del grupo G4 de la C.H. Santiago Antúnez de Mayolo. El evento ocurrió al momento del cierre del seccionador de barra A en dicha celda, como parte del proceso de energización, tras la finalización de un mantenimiento programado. La falla fue originada por la presencia de una tierra temporal no retirada en el lado de 220 kV de la celda del grupo G4, según lo informado por ELECTROPERÚ, titular de la S.E Campo Armiño. Como consecuencia, se produjo la desconexión de las siguientes líneas de 220 kV: L-2051 y L-2052 (Cotaruse – Campo Armiño) en Cotaruse; L-2218 y L-2219 (Campo Armiño – Pachachaca) en Pachachaca; L-2220 (Campo Armiño – Huayucachi) en Huayucachi; L-2201 y L-2202 (Campo Armiño – Pomacocha) en Pomacocha; y L-2225 (Campo Armiño – Colcabamba) en Colcabamba, debido a la activación de su protección de distancia (21), según lo informado por las empresas REP y TRANSMANTARO titulares de las líneas. Adicionalmente, se registró la desconexión de las líneas L-2140 y L-2141 (Cerro del Águila - Colcabamba) en la S.E Colcabamba por activación de la protección de disparo y bloqueo (K86), cuya causa se encuentra en revisión, según lo informado por TRANSMANTARO, titular de las celdas de línea en la S.E Colcabamba. Por otro lado, la línea L-2224 (Pachachaca – Oroya Nueva) quedó con tensión de retorno desde la subestación Oroya Nueva. La desconexión de las líneas de 220 kV provocó la desconexión de las CC.HH. Santiago Antúnez de Mayolo (598.35 MW), Restitución (201.09 MW) y la C.H. Cerro del Águila (572.20 MW). Asimismo, durante el evento también se registraron las desconexiones de las CC.HH. Ángel I, II y III, con un total de 59.60 MW, y Runatullo II y III, con un total de 40.53 MW. El evento dio como resultado, una pérdida total de 1471.77 MW de generación y a consecuencia de ello la frecuencia del SEIN disminuyó hasta 58.61 Hz, activándose el ERACMF, lo que derivó en la interrupción de suministros por un total de 1394.74 MW. Por otro lado, a las 08:32:03 h se produjo la desconexión de las líneas L-2231 (Huancavelica - Independencia) y L-2130 (Huancavelica - Chiribamba) en la S.E Huancavelica, por actuación de su protección de sobretensión (59), interrumpiendo los suministros de las SS.EE de Huancavelica y Mollepata con un total de 15,0 MW y 17,0 MW aproximadamente. Al respecto, el COES, inmediatamente después de ocurrido el evento, coordinó el arranque e incremento de generación de las siguientes centrales: se coordinó el arranque de los generadores TG3 de la C.T. RF Planta Ilo, TG1 y TG2 de la C.T. Chilca 1, TG11 y TG12 de la C.T. Fenix, TG5 de la C.T. RF Talara y de la C.H Huanza. Asimismo, se coordinó el incremento de generación a máxima potencia en las centrales Huinco, Ventanilla, Charcani V, estas acciones fueron realizadas con el objetivo de restablecer la frecuencia del SEIN. A partir de las 08:45 h, se inició el restablecimiento de los suministros interrumpidos. Asimismo, 08:55 h el CCO-COES informó a todos los Agentes del SEIN restablecer toda su carga interrumpida. A las 09:18:52 h, durante el proceso de restablecimiento, se energizó la línea L-2220 (Huayucachi - Campo Armiño) desde la subestación Huayucachi, en estas circunstancias, se produjo la desconexión de la línea L-2116 (Huanza - Orcotuna) en la S.E Orcotuna por la actuación de su protección de sobretensión (59), interrumpiendo los suministros de la S.E Huayucachi con un total de 33,218 MW. A las 09:25:22 h, se energizó la barra de 220 kV de la S.E Campo Armiño. A las 09:37 h y 09:47 h se energizó la barra de 220 kV de la SS.EE Mollepata y Huayucachi respectivamente, y se procedió a restablecer la carga interrumpida de Mollepata y Huayucachi."
+ },
+ {
+  "id": 316277,
+  "ubicacion": "L. KALLPA - CHILCA",
+  "equipo": "L-2097",
+  "familia": "LINEA",
+  "descripcion": "DESCONEXIÓN DE LAS LÍNEAS L-2097 Y L-2098 (CHILCA-KALLPA) DE 220 KV POR FALLA",
+  "detalle": "Desconectaron intempestivamente las líneas L-2097/L-2098 (Chilca REP – CT Kallpa) de 220 kV por actuación de su esquema de pérdida de comunicación de la protección diferencial, debido a falla en el módulo de baterías de los servicios auxiliares de la S.E Chilca REP, según lo informado por Red de Energía del Perú, titular de los equipos en la S.E Chilca REP. Como consecuencia desconectaron los generadores TG1 y TG2 de la C.T. Kallpa con 179.7 MW y 195.9 MW respectivamente y por ello la frecuencia descendió a 59.2 Hz, activando el Esquema Automático de Rechazo de Carga por Mínima Frecuencia (ERACMF), interrumpiendo un total de 120.23 MW. A las 13:55 h y 13:58 h, se coordinó con Aceros Arequipa y Sider Perú operar sus plantas en carga lineal. A las 14:16 h, se indicó que normalicen su producción. A las 13:59 h, se coordinó con los usuarios regulados normalizar los suministros interrumpidos. A las 14:03 h, se coordinó con los usuarios libres normalizar su carga interrumpida. A las 14:19:12 h y 14:25:18 h, se energizaron las líneas L-2097 y L-2098 respectivamente. A las 15:26 h y 16:07 h, sincronizaron los generadores TG1 y TG2 por prueba. A las 18:38 h, los generadores TG1 y TG2 quedaron disponibles"
+ },
+ {
+  "id": 317060,
+  "ubicacion": "L. TALTA - TAMBOMAYO",
+  "equipo": "L-1048",
+  "familia": "LINEA",
+  "descripcion": "SE PRODUJO RECIERRE EXITOSO EN LA LÍNEA L-1048 (TALTA – TAMBOMAYO) DE 138 KV",
+  "detalle": "Se produjo recierre exitoso en la línea L-1048 (Talta – Tambomayo) de 138 kV por falla monofásica a tierra en la fase \"T\" ubicada a 14.7 km de la S.E. Tambomayo, debido a descargas atmosféricas, según lo informado por Conenhua, titular de la línea. No se reportó interrupción de suministros."
+ },
+ {
+  "id": 319756,
+  "ubicacion": "L. TINGO MARÍA - AUCAYACU",
+  "equipo": "L-1122",
+  "familia": "LINEA",
+  "descripcion": "DECLARACIÓN DE SITUACIÓN EXCEPCIONAL EN LA LÍNEA L-1122 (TINGO MARÍA - AUCAYACU) DE 138 KV",
+  "detalle": "Se declaró situación excepcional en la línea L-1122 (Tingo María - Aucayacu) de 138 kV a fin de abastecer de suministro eléctrico a las subestaciones de Aucayacu, Tocache, Juanjui y Bellavista. A las 12:27 h, Se desconectó la línea L-1017 para evitar la sobrecarga en la línea L-1122. A las 17:04 h, culminó la situación excepcional."
+ },
+ {
+  "id": 318699,
+  "ubicacion": "L. ISHCAYUCRO - PARAGSHA II",
+  "equipo": "L-2063",
+  "familia": "LINEA",
+  "descripcion": "PRIMERA ENERGIZACIÓN DE LA LÍNEA L-2063 (PARAGSHA II - ISHCAYUCRO) DE 220 KV",
+  "detalle": "Se realizó primera energización de la línea L-2063 (Paragsha II-Ishcayucro) de 220 kV desde la S.E. Paragsha II por pruebas. No se reportó consecuencias en el SEIN. A las 10:16 h, se conectó la línea L-2063 en la SE. Ishcayucro con verificación de sincronismo."
+ },
+ {
+  "id": 320924,
+  "ubicacion": "L. TRUJILLO NORTE - CHIMBOTE 1",
+  "equipo": "L-2233",
+  "familia": "LINEA",
+  "descripcion": "RECIERRE EN LA LÍNEA L-2233 (TRUJILLO NORTE - CHIMBOTE 1) DE 220 KV",
+  "detalle": "Se produjo un recierre en la línea L-2233 (Trujillo Norte - Chimbote 1) de 220 kV por falla monofásica en la fase \"R\" a 55.6 km de la S.E Chimbote 1, debido a quema de caña entre las estructuras E-149 y E-150, según lo informado por Red de Energía del Perú, titular de la línea."
+ },
+ {
+  "id": 319622,
+  "ubicacion": "C.T. TUMBES",
+  "equipo": "MAK1",
+  "familia": "GT",
+  "descripcion": "DESCONEXIÓN DEL GENERADOR MAK1 DE LA C.T. TUMBES",
+  "detalle": "Desconectó el generador MAK1 de la C.T. Tumbes por baja presión de aire del generador MAK1, según lo informado por ELECTROPERÚ, titular de la central. No hubo interrupción de suministro. A las 05:39 h, el generador MAK1 sincronizó con el SEIN."
+ },
+ {
+  "id": 315145,
+  "ubicacion": "L. YARABAMBA - MONTALVO",
+  "equipo": "L-5035",
+  "familia": "LINEA",
+  "descripcion": "DESCONECTÓ LA LÍNEA L-5035 (MONTALVO – YARABAMBA) DE 500 KV POR ERROR HUMANO DURANTE TRABAJOS DE MANTENIMIENTO EN LA S.E. MONTALVO",
+  "detalle": "Desconectó la línea L-5035 (Montalvo – Yarabamba) de 500 kV por activación de disparo transferido desde la S.E Montalvo, momento en que se realizaba trabajos de mantenimiento en la S.E. Montalvo por personal de la empresa ABY Transmisión Sur. Simultáneamente, se produjo la desconectó la línea L-5039 (Montalvo - Ilo 4) de 500 kV. Como consecuencia, el usuario libre Southern disminuyó su carga en total 2.34 MW en la S.E. Toquepala. A las 16:21 h, Minera Quellaveco disminuyó su carga en total 124 MW, por activación del esquema de automático de rechazo de carga por sobrecarga de las líneas L-2025/L-2026. A las 16:25 h, se coordinó con Southern, normalizar su carga interrumpida. A las 16:26 h, el COES coordinó con la Minera Quellaveco limitar la normalización de su carga a 20 MW (RMC). A las 17:03 h, se conectó la línea L-5035. A las 17:04 h, se coordinó con la Minera Quellaveco normalizar su carga al 100%."
+ },
+ {
+  "id": 322700,
+  "ubicacion": "C.T. CTB CALLAO",
+  "equipo": "CENTRAL",
+  "familia": "CT",
+  "descripcion": "DESCONEXIÓN DE LA C.T. CALLAO POR FALLA EXTERNA",
+  "detalle": "Desconectó la C.T. Callao con 1.2 MW por falla externa en la red de distribución de 10 kV de Pluz Energía, de acuerdo con lo informado por PETRAMAS, titular de la central. La central quedó indisponible a la espera de reposición de la red de 10 kV. A las 15:43 h, la central sincronizó con el SEIN."
+ },
+ {
+  "id": 320667,
+  "ubicacion": "L. PUNO - TUCARI",
+  "equipo": "L-6007",
+  "familia": "LINEA",
+  "descripcion": "DESCONEXIÓN DE LA LÍNEA L-6007 (PUNO - ARUNTANI) DE 60 KV",
+  "detalle": "Desconectó la línea L-6007 (Puno - Aruntani) de 60 kV por falla monofásica en la fase \"R\" a 50 km de la S.E. Puno, debido a causa no informada por ARUNTANI, titular de la línea. Como consecuencia se interrumpió el el suministro de la S.E. Tucari con 0.3 MW. A las 14:08:50 h, se conectó la línea L-6007 y se procedió a restablecer el suministro interrumpido."
+ },
+ {
+  "id": 322661,
+  "ubicacion": "L. MOROCOCHA - CARLOS FRANCISCO",
+  "equipo": "L-6533",
+  "familia": "LINEA",
+  "descripcion": "DESCONEXIÓN DE LA LÍNEA L-6533 (NUEVA MOROCOCHA - CARLOS FRANCISCO) DE 50 KV",
+  "detalle": "Desconectó la línea L-6533 (Nueva Morococha - Carlos Francisco) de 50 kV por actuación de su sistema de protección, debido a un desbalance de corriente originado por el seccionamiento (cuello muerto) de la línea L-6530 (Pachachaca - Morococha) de 50 kV, según lo informado por LINEAS ANDINAS SECUNDARIAS, titular de las líneas. No se presentó interrupción de suministros en el SEIN. A las 08:18:21 h, se conectó la línea en la S.E. Nueva Morococha."
+ },
+ {
+  "id": 322731,
+  "ubicacion": "S.E. PORTILLO",
+  "equipo": "SS.EE.",
+  "familia": "SSEE",
+  "descripcion": "DECLARACIÓN DE SITUACIÓN EXCEPCIONAL EN LA S.E. PORTILLO 60 kV",
+  "detalle": "Se declaró situación excepcional en la S.E. Portillo por apertura del interruptor del acoplamiento de barras de 60 kV, debido a sobrecarga en la línea L-6578 (Portillo - Santa Clara) de 60 kV, quedando las líneas L-6011 y L-6578 conectadas a la barra B y el resto de los equipos a la barra A."
+ },
+ {
+  "id": 318655,
+  "ubicacion": "C.H. ÁNGEL I",
+  "equipo": "G2-ANGI",
+  "familia": "GH",
+  "descripcion": "DESCONEXIÓN DE LA UNIDAD G2 DE LA C.H. ANGEL 1",
+  "detalle": "Desconectó la unidad G2 de la C.H. Ángel 1, debido a falso contacto en las borneras del circuito de alimentación AC, del tablero de control de equipos generales (TCEG), según lo informado por GEPSA, propietario del equipo. La unidad quedó fuera de servicio para su inspección. A las13:54 h ingresó en servicio la unidad."
+ },
+ {
+  "id": 315006,
+  "ubicacion": "C.E. CENTRAL EOLICA WAYRA I",
+  "equipo": "CENTRAL",
+  "familia": "CE",
+  "descripcion": "DESCONEXIÓN DE LOS CIRCUITO N° 1 Y N°3 DE LA C.E. WAYRA POR FALLA",
+  "detalle": "Se produjo la desconexión de los circuitos N° 1 y N°3 de la C.E. Wayra con un total de 1.58 MW por actuación del sistema de protección debido a falla monofásica a tierra en el cable de media tensión, según lo informado por ENEL GREEN POWER, titular de la central. Los circuitos quedaron fuera de servicio para mantenimiento correctivo. A las 17:35 h del 02.04.2023 los circuitos se declaró la disponibilidad de los circuitos."
+ },
+ {
+  "id": 320996,
+  "ubicacion": "C.S. SAN MARTIN SOLAR",
+  "equipo": "G.S. SAN MARTIN-BL1",
+  "familia": "GS",
+  "descripcion": "DESCONEXIÓN DE LOS TRANSFORMADORES TR-220 Y TR-221 220/33 KV DE LA S.E. SAN MARTIN",
+  "detalle": "Desconectaron los transformadores TR-220 y TR-221 220/33 kV de la subestación San Martin, por actuación de su protección sobrecorriente del transformador zigzag TZ-01 y TZ-02 en 33KV, originado por una falla monofásica a tierra en la fase \"R\" del circuito L3, según lo informado por JOYA SOLAR S.A.C, titular de los equipos. Como consecuencia la CS San Martín desconectó con un total de 77.97 MW. No se reportó interrupción de suministros en el SEIN. A las 15:30 h, se conectó el transformador TR-220. A las 15:44 h, se conectó el transformador TR-221."
+ },
+ {
+  "id": 316225,
+  "ubicacion": "C.T. CHILCA 2",
+  "equipo": "TG41",
+  "familia": "GT",
+  "descripcion": "DESCONEXIÓN DEL GENERADOR TG41 DE LA C.T. CHILCA 2 POR FALLA",
+  "detalle": "Desconectó el generador TG41 de la C.T. Chilca 2 con 68.84 MW, por falla en el sensor de gas en el compartimiento de la turbina, según lo informado por ENGIE, titular del equipo. Como consecuencia desconectó el generador TV42 con 31 MW, dado que estaban operando en ciclo combinado. No se reportó interrupción de suministro. A las 13:56:46 h sincronizó la unidad TG41 con el SEIN."
+ },
+ {
+  "id": 319311,
+  "ubicacion": "S.E. C.T. TUMBES",
+  "equipo": "T1-60/33/10",
+  "familia": "TRAFO3D",
+  "descripcion": "DESCONEXIÓN DEL TRANSFORMADOR DE 60/33/10 KV DE LA C.T. TUMBES",
+  "detalle": ""
+ },
+ {
+  "id": 315197,
+  "ubicacion": "L. ZORRITOS - MACHALA",
+  "equipo": "L-2280_old",
+  "familia": "LINEA",
+  "descripcion": "IMPORTACIÓN DE ENERGÍA ELÉCTRICA DESDE EL SISTEMA ECUATORIANO",
+  "detalle": "Se transfirió la SE. Zorritos con 45 MW al sistema eléctrico ecuatoriano mediante el cierre del interruptor de la línea L-2280 (Zorritos - Machala) de 220 kV en la S.E. Zorritos y la apertura de la línea L-2249 en la SE. Zorritos. A las 22:58 h se retorno la carga de Zorritos hacia el sistema peruano."
+ }
+]

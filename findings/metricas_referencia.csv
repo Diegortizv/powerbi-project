@@ -1,0 +1,298 @@
+kpi,filtro,valor,definicion
+N Eventos,(sin filtro),6494.0,COUNTROWS(fact_eventos)
+N Fallas,(sin filtro),4715.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,(sin filtro),1000.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),(sin filtro),374.045898,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),(sin filtro),85.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,(sin filtro),106163.823,SUM(fact_eventos[mw_afectados])
+% con Corte,(sin filtro),0.406794,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,(sin filtro),452.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,(sin filtro),180.388889,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,anio = 2023,1979.0,COUNTROWS(fact_eventos)
+N Fallas,anio = 2023,1632.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,anio = 2023,549.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),anio = 2023,338.106993,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),anio = 2023,62.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,anio = 2023,36488.672,SUM(fact_eventos[mw_afectados])
+% con Corte,anio = 2023,0.411915,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,anio = 2023,186.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,anio = 2023,164.916667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,anio = 2024,2017.0,COUNTROWS(fact_eventos)
+N Fallas,anio = 2024,1473.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,anio = 2024,552.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),anio = 2024,431.346024,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),anio = 2024,83.33,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,anio = 2024,27665.353,SUM(fact_eventos[mw_afectados])
+% con Corte,anio = 2024,0.391681,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,anio = 2024,176.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,anio = 2024,168.083333,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,anio = 2025,2498.0,COUNTROWS(fact_eventos)
+N Fallas,anio = 2025,1610.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,anio = 2025,602.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),anio = 2025,356.251157,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),anio = 2025,100.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,anio = 2025,42009.798,SUM(fact_eventos[mw_afectados])
+% con Corte,anio = 2025,0.415635,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,anio = 2025,201.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,anio = 2025,208.166667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = C.E.,69.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = C.E.,66.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = C.E.,7.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = C.E.,1051.278986,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = C.E.,1019.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = C.E.,1231.04,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = C.E.,0.0,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = C.E.,4.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = C.E.,1.916667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = C.H.,1523.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = C.H.,1513.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = C.H.,216.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = C.H.,284.617058,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = C.H.,91.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = C.H.,32774.898,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = C.H.,0.027861,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = C.H.,165.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = C.H.,42.305556,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = C.S.,15.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = C.S.,13.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = C.S.,7.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = C.S.,757.321333,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = C.S.,127.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = C.S.,229.76,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = C.S.,0.0,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = C.S.,1.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = C.S.,0.416667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = C.T.,431.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = C.T.,429.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = C.T.,79.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = C.T.,250.798956,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = C.T.,78.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = C.T.,20257.267,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = C.T.,0.035948,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = C.T.,46.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = C.T.,11.972222,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = S.E.,1310.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = S.E.,492.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = S.E.,285.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = S.E.,842.575634,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = S.E.,742.5,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = S.E.,13694.959,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = S.E.,0.56383,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = S.E.,33.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = S.E.,36.388889,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = línea,3141.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = línea,2200.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = línea,404.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = línea,222.683986,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = línea,30.42,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = línea,37489.215,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = línea,0.64042,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = línea,203.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = línea,87.25,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tecnologia = otro,5.0,COUNTROWS(fact_eventos)
+N Fallas,tecnologia = otro,2.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tecnologia = otro,2.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tecnologia = otro,73.076,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tecnologia = otro,65.2,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tecnologia = otro,486.684,SUM(fact_eventos[mw_afectados])
+% con Corte,tecnologia = otro,1.0,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tecnologia = otro,0.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tecnologia = otro,0.138889,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tipo_evento = desconexión,4280.0,COUNTROWS(fact_eventos)
+N Fallas,tipo_evento = desconexión,4280.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tipo_evento = desconexión,971.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tipo_evento = desconexión,238.332946,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tipo_evento = desconexión,48.275,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tipo_evento = desconexión,98503.422,SUM(fact_eventos[mw_afectados])
+% con Corte,tipo_evento = desconexión,0.435692,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tipo_evento = desconexión,421.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tipo_evento = desconexión,118.888889,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tipo_evento = otro,234.0,COUNTROWS(fact_eventos)
+N Fallas,tipo_evento = otro,0.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tipo_evento = otro,0.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tipo_evento = otro,437.732051,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tipo_evento = otro,31.5,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tipo_evento = otro,1510.414,SUM(fact_eventos[mw_afectados])
+% con Corte,tipo_evento = otro,0.694444,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tipo_evento = otro,0.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tipo_evento = otro,6.5,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tipo_evento = recierre,435.0,COUNTROWS(fact_eventos)
+N Fallas,tipo_evento = recierre,435.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tipo_evento = recierre,108.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tipo_evento = recierre,1.390805,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tipo_evento = recierre,0.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tipo_evento = recierre,5982.987,SUM(fact_eventos[mw_afectados])
+% con Corte,tipo_evento = recierre,0.095522,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tipo_evento = recierre,48.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tipo_evento = recierre,12.083333,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,tipo_evento = situación excepcional,1545.0,COUNTROWS(fact_eventos)
+N Fallas,tipo_evento = situación excepcional,0.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,tipo_evento = situación excepcional,0.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),tipo_evento = situación excepcional,845.278155,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),tipo_evento = situación excepcional,656.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,tipo_evento = situación excepcional,167.0,SUM(fact_eventos[mw_afectados])
+% con Corte,tipo_evento = situación excepcional,,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,tipo_evento = situación excepcional,0.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,tipo_evento = situación excepcional,42.916667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,temporada = Estiaje,3430.0,COUNTROWS(fact_eventos)
+N Fallas,temporada = Estiaje,2404.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,temporada = Estiaje,761.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),temporada = Estiaje,414.320411,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),temporada = Estiaje,91.115,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,temporada = Estiaje,51258.314,SUM(fact_eventos[mw_afectados])
+% con Corte,temporada = Estiaje,0.390994,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,temporada = Estiaje,279.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,temporada = Estiaje,163.333333,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,temporada = Lluvias,3064.0,COUNTROWS(fact_eventos)
+N Fallas,temporada = Lluvias,2311.0,"N Eventos con tipo_evento en {desconexión, recierre} (KEEPFILTERS)"
+Equipos con Fallas,temporada = Lluvias,668.0,nº de equipo_id distintos con al menos una desconexión o recierre
+Duración Promedio (min),temporada = Lluvias,328.960525,AVERAGE(fact_eventos[duracion_min])
+Duración Mediana (min),temporada = Lluvias,76.0,MEDIAN(fact_eventos[duracion_min])
+MW Afectados,temporada = Lluvias,54905.509,SUM(fact_eventos[mw_afectados])
+% con Corte,temporada = Lluvias,0.422778,eventos con hubo_corte = TRUE / eventos con hubo_corte no vacío
+Equipos Reincidentes,temporada = Lluvias,261.0,nº de equipo_id con >= 3 eventos de tipo desconexión o recierre en el contexto filtrado
+Eventos por Mes,temporada = Lluvias,204.266667,N Eventos / nº de meses calendario (Año-Mes) en el contexto
+N Eventos,mes = 2023-01,192.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-01,,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-01,,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-01,192.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-02,223.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-02,192.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-02,0.161458,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-02,415.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-03,219.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-03,223.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-03,-0.017937,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-03,634.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-04,158.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-04,219.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-04,-0.278539,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-04,792.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-05,131.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-05,158.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-05,-0.170886,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-05,923.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-06,129.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-06,131.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-06,-0.015267,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-06,1052.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-07,129.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-07,129.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-07,0.0,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-07,1181.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-08,121.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-08,129.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-08,-0.062016,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-08,1302.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-09,123.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-09,121.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-09,0.016529,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-09,1425.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-10,174.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-10,123.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-10,0.414634,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-10,1599.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-11,154.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-11,174.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-11,-0.114943,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-11,1753.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2023-12,226.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2023-12,154.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2023-12,0.467532,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2023-12,1979.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-01,169.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-01,226.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-01,-0.252212,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-01,169.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-02,158.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-02,169.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-02,-0.065089,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-02,327.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-03,165.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-03,158.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-03,0.044304,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-03,492.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-04,165.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-04,165.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-04,0.0,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-04,657.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-05,191.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-05,165.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-05,0.157576,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-05,848.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-06,130.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-06,191.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-06,-0.319372,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-06,978.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-07,144.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-07,130.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-07,0.107692,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-07,1122.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-08,143.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-08,144.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-08,-0.006944,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-08,1265.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-09,133.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-09,143.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-09,-0.06993,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-09,1398.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-10,190.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-10,133.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-10,0.428571,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-10,1588.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-11,203.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-11,190.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-11,0.068421,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-11,1791.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2024-12,226.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2024-12,203.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2024-12,0.1133,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2024-12,2017.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-01,215.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-01,226.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-01,-0.048673,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-01,215.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-02,270.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-02,215.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-02,0.255814,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-02,485.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-03,226.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-03,270.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-03,-0.162963,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-03,711.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-04,228.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-04,226.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-04,0.00885,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-04,939.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-05,194.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-05,228.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-05,-0.149123,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-05,1133.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-06,184.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-06,194.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-06,-0.051546,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-06,1317.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-07,134.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-07,184.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-07,-0.271739,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-07,1451.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-08,160.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-08,134.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-08,0.19403,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-08,1611.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-09,219.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-09,160.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-09,0.36875,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-09,1830.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-10,217.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-10,219.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-10,-0.009132,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-10,2047.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-11,227.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-11,217.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-11,0.046083,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-11,2274.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"
+N Eventos,mes = 2025-12,224.0,COUNTROWS(fact_eventos)
+Eventos Mes Anterior,mes = 2025-12,227.0,N Eventos del mes calendario anterior (DATEADD -1 MONTH)
+Variación %,mes = 2025-12,-0.013216,(N Eventos - Eventos Mes Anterior) / Eventos Mes Anterior
+Eventos Acumulados en el Año,mes = 2025-12,2498.0,"TOTALYTD(N Eventos, dim_fecha[Fecha])"

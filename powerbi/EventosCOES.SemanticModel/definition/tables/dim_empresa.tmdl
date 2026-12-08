@@ -1,0 +1,31 @@
+/// Empresas titulares. Una fila = una empresa.
+table dim_empresa
+	lineageTag: 87290ad6-d85c-44a8-8e98-6301e064cf98
+
+	/// Nombre de la empresa titular tal como lo publica el COES.
+	column Empresa
+		dataType: string
+		isKey
+		lineageTag: 7fe100f1-48ea-409c-b567-19a0e39cfcba
+		summarizeBy: none
+		sourceColumn: Empresa
+
+	/// Transmisión, Generación, Distribución o Usuario libre.
+	column 'Tipo de Empresa'
+		dataType: string
+		lineageTag: 5790afca-758a-42c2-88f9-9792b8509167
+		summarizeBy: none
+		sourceColumn: Tipo de Empresa
+
+	partition dim_empresa = m
+		mode: import
+		source =
+				let
+				    Origen = Eventos_Base,
+				    Columnas = Table.SelectColumns(Origen, {"empresa", "tipo_empresa"}),
+				    Unicas = Table.Distinct(Columnas, {"empresa"}),
+				    TipoLegible = Table.TransformColumns(Unicas, {{"tipo_empresa", each Record.FieldOrDefault([TRANSMISION = "Transmisión", GENERACION = "Generación", DISTRIBUCION = "Distribución", #"USUARIO LIBRE" = "Usuario libre"], _, "Sin definir"), type text}}),
+				    Nombres = Table.RenameColumns(TipoLegible, {{"empresa", "Empresa"}, {"tipo_empresa", "Tipo de Empresa"}})
+				in
+				    Nombres
+

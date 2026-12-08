@@ -1,0 +1,16 @@
+/// Carpeta que contiene eventos.csv, terminada en \. En otra máquina: editar este parámetro (Transformar datos > Editar parámetros) o ejecutar uv run python -m src.set_ruta_datos.
+expression RutaDatos = "C:\Users\dortiz\proyecto-powerbi\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3a630704-efe3-49c4-a534-f68d315a613b
+
+/// Lee data/processed/eventos.csv (UTF-8, separador coma, campos entre comillas con saltos de línea) y asigna tipos. No se carga al modelo: la usan fact_eventos y dim_empresa.
+expression Eventos_Base =
+		let
+		    Origen = Csv.Document(File.Contents(RutaDatos & "eventos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+		    Columnas = Table.SelectColumns(Encabezados, {"id", "inicio", "final", "fecha", "empresa", "tipo_empresa", "ubicacion", "equipo", "equipo_id", "familia_nombre", "tecnologia", "tipo_evento", "causa", "hubo_corte", "duracion_min", "evento_largo", "kv", "mw_generacion", "mw_carga_interrumpida", "mw_afectados", "hora", "descripcion"}),
+		    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"causa", "hubo_corte", "kv", "mw_generacion", "mw_carga_interrumpida", "mw_afectados"}),
+		    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"id", Int64.Type}, {"inicio", type datetime}, {"final", type datetime}, {"fecha", type date}, {"hubo_corte", type logical}, {"duracion_min", type number}, {"evento_largo", type logical}, {"kv", type number}, {"mw_generacion", type number}, {"mw_carga_interrumpida", type number}, {"mw_afectados", type number}, {"hora", Int64.Type}}, "en-US")
+		in
+		    Tipos
+	lineageTag: d047ac36-2853-4079-b98f-fe8ad3487146
+
